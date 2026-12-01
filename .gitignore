@@ -1,0 +1,32 @@
+# Generated data and model weights
+outputs/
+logs/
+checkpoints/
+temp/
+assets/datasets/
+assets/stable-diffusion*/
+assets/target_images/
+assets/test_images/
+assets/obfs_target_images/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# Local environments and credentials
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+*.pem
+*.key
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,16 @@
+# Python 3.10; legacy research dependency specification.
+# Install PyTorch first using the CUDA 12.1 command in README.md.
+torch==2.2.1
+torchvision==0.17.1
+diffusers==0.9.0
+transformers==4.30.0
+huggingface-hub==0.25.2
+numpy==1.26.4
+scipy==1.11.4
+opencv-python==4.10.0.84
+Pillow==10.2.0
+facenet-pytorch==2.5.3
+tqdm==4.65.0
+ftfy==6.2.0
+regex==2023.6.3
+requests>=2.31,<3

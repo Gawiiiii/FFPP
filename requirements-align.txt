@@ -1,0 +1,2 @@
+# Optional: only needed for align.py. Install a C++ compiler and CMake first.
+dlib==19.24.2

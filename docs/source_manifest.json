@@ -1,0 +1,237 @@
+{
+  "description": "Source hashes before publication cleanup; source paths are relative provenance labels, not runtime paths.",
+  "upstream_wdp_commit": "bd0a8e4",
+  "files": [
+    {
+      "path": "adversarial_optimization.py",
+      "source": "Facial-Privacy-Protection/adversarial_optimization.py",
+      "source_sha256": "512caea3467efea2f7d24c1988272dc13f92c952fc8c384f23fda1d4b0239058",
+      "release_sha256": "512caea3467efea2f7d24c1988272dc13f92c952fc8c384f23fda1d4b0239058",
+      "modified_for_release": false
+    },
+    {
+      "path": "attention_control.py",
+      "source": "Facial-Privacy-Protection/attention_control.py",
+      "source_sha256": "d817323bcf46b0dd3bfc62ceb3e36d0f789345efb327b40ad5124b7f4a7ec2a5",
+      "release_sha256": "d817323bcf46b0dd3bfc62ceb3e36d0f789345efb327b40ad5124b7f4a7ec2a5",
+      "modified_for_release": false
+    },
+    {
+      "path": "align.py",
+      "source": "Facial-Privacy-Protection/align.py",
+      "source_sha256": "889ca5df53dd02b3e462aeec44c73bf1ca09922cc9fa5391c017c272f41aee8c",
+      "release_sha256": "1172538229027ec218f08ffe9d8831442f15c1e813250cdb53c2b0504558aa91",
+      "modified_for_release": true
+    },
+    {
+      "path": "dataset.py",
+      "source": "Facial-Privacy-Protection/dataset.py",
+      "source_sha256": "dcfad0cdc5ab4f808151ce63500a0211c1696500a259e3c6083951689f6bc100",
+      "release_sha256": "2bf3805791c36a0caa2396631f7b529cd036ce797cc3837f6a5252427c07de77",
+      "modified_for_release": true
+    },
+    {
+      "path": "cache_teacher_outputs.py",
+      "source": "Facial-Privacy-Protection/cache_teacher_outputs.py",
+      "source_sha256": "8a830ec2e815b768c80d8e3cc900626572cdaf18ebaa5f4428dddf069f6054f7",
+      "release_sha256": "cadc46ab93eb58c84b62e99e7e033b9f8deee5fa7429f3aa1713e1f6bd18521a",
+      "modified_for_release": true
+    },
+    {
+      "path": "train_student_wdp.py",
+      "source": "Facial-Privacy-Protection/train_student_wdp.py",
+      "source_sha256": "2ca94d75633e2cc3ff0cf04b5e4fe02fe3f979c451252d34356473669832cf3c",
+      "release_sha256": "523a18d267ae530682cce0514aae7efbf93bde3017009359424c5d68b1ded485",
+      "modified_for_release": true
+    },
+    {
+      "path": "generate_student_outputs.py",
+      "source": "Facial-Privacy-Protection/generate_student_outputs.py",
+      "source_sha256": "0c1222ad7c4d27dab2625f9a0e19b28f03f7931da1ccdb73a315cb52c3286749",
+      "release_sha256": "d8246b84f865902387c39ca6048c130924883391c92f251a59767649f97e7365",
+      "modified_for_release": true
+    },
+    {
+      "path": "evaluate_baseline_verification_protocol.py",
+      "source": "Facial-Privacy-Protection/evaluate_baseline_verification_protocol.py",
+      "source_sha256": "551a082cd7e523dbec306cbe9ccd2ca0a7ad1e20172e48abbba628c947a85d81",
+      "release_sha256": "551a082cd7e523dbec306cbe9ccd2ca0a7ad1e20172e48abbba628c947a85d81",
+      "modified_for_release": false
+    },
+    {
+      "path": "evaluate_quality_fast.py",
+      "source": "Facial-Privacy-Protection/evaluate_quality_fast.py",
+      "source_sha256": "cd99ef7f118a6e575b0ed00782d2ddeed7f9ffff825570bfeeb65cf3768b4e1d",
+      "release_sha256": "cd99ef7f118a6e575b0ed00782d2ddeed7f9ffff825570bfeeb65cf3768b4e1d",
+      "modified_for_release": false
+    },
+    {
+      "path": "evaluate_quality_protocol.py",
+      "source": "Facial-Privacy-Protection/evaluate_quality_protocol.py",
+      "source_sha256": "617b3653337074598e81a287d173541636d5240e4626440d80bb4aff43355f22",
+      "release_sha256": "617b3653337074598e81a287d173541636d5240e4626440d80bb4aff43355f22",
+      "modified_for_release": false
+    },
+    {
+      "path": "evaluate_protocol_fid.py",
+      "source": "Facial-Privacy-Protection/evaluate_protocol_fid.py",
+      "source_sha256": "19959e59dfcb981803a8ab0371e1b3364ca0019ddded478abb43e2c007dbb995",
+      "release_sha256": "19959e59dfcb981803a8ab0371e1b3364ca0019ddded478abb43e2c007dbb995",
+      "modified_for_release": false
+    },
+    {
+      "path": "summarize_protocol_run.py",
+      "source": "Facial-Privacy-Protection/summarize_protocol_run.py",
+      "source_sha256": "a8ff38324e413faeb8a5c997adbad56a6fbb6b1c3808c37e6fdc2ca70dd3ba24",
+      "release_sha256": "a8ff38324e413faeb8a5c997adbad56a6fbb6b1c3808c37e6fdc2ca70dd3ba24",
+      "modified_for_release": false
+    },
+    {
+      "path": "scripts/augment_teacher_cache_attention.py",
+      "source": "Facial-Privacy-Protection/scripts/augment_teacher_cache_attention.py",
+      "source_sha256": "5e7e006644272222662525e92271f4ec1723a7f0b3b954547a5862f40b624aa1",
+      "release_sha256": "dca6d4d66628b362daccf0761e082999a5a6deca7aeaa623e419242e05de7c6d",
+      "modified_for_release": true
+    },
+    {
+      "path": "models/__init__.py",
+      "source": "Facial-Privacy-Protection/models/__init__.py",
+      "source_sha256": "0890f4caef752733f96d722ad2c31d740132fe8c3e38e9f3b65d06ec1fb9e874",
+      "release_sha256": "0890f4caef752733f96d722ad2c31d740132fe8c3e38e9f3b65d06ec1fb9e874",
+      "modified_for_release": false
+    },
+    {
+      "path": "models/student_wdp.py",
+      "source": "Facial-Privacy-Protection/models/student_wdp.py",
+      "source_sha256": "31a92f71a3cbe00ddc1b637486990a6612f412aa56e2b39a78e78429fa529ba1",
+      "release_sha256": "31a92f71a3cbe00ddc1b637486990a6612f412aa56e2b39a78e78429fa529ba1",
+      "modified_for_release": false
+    },
+    {
+      "path": "losses/__init__.py",
+      "source": "Facial-Privacy-Protection/losses/__init__.py",
+      "source_sha256": "493f4e1953e739f7d365de39355b38624c24d6d38f81c366bdcedfee732b9c10",
+      "release_sha256": "493f4e1953e739f7d365de39355b38624c24d6d38f81c366bdcedfee732b9c10",
+      "modified_for_release": false
+    },
+    {
+      "path": "losses/student_wdp_losses.py",
+      "source": "Facial-Privacy-Protection/losses/student_wdp_losses.py",
+      "source_sha256": "2d32943ac28ce36f28a3305a7102c0b07f8f657aad8daa4c3274f22f570f84e4",
+      "release_sha256": "2d32943ac28ce36f28a3305a7102c0b07f8f657aad8daa4c3274f22f570f84e4",
+      "modified_for_release": false
+    },
+    {
+      "path": "utils/__init__.py",
+      "source": "Facial-Privacy-Protection/utils/__init__.py",
+      "source_sha256": "8203c7a589603716fbffbe881495a02662ccd680d11a672768dc9f10f0f681b8",
+      "release_sha256": "038821ed6c6f622b9255e8d8651e360bd2b2bed10928641df54dc38f17cf5e66",
+      "modified_for_release": true
+    },
+    {
+      "path": "utils/runtime_monitor.py",
+      "source": "Facial-Privacy-Protection/utils/runtime_monitor.py",
+      "source_sha256": "da78c7f495a29128bb9691f4534e0466b38ba315462f9cfa2992b2ed6da01673",
+      "release_sha256": "da78c7f495a29128bb9691f4534e0466b38ba315462f9cfa2992b2ed6da01673",
+      "modified_for_release": false
+    },
+    {
+      "path": "utils/attention_capture.py",
+      "source": "Facial-Privacy-Protection/utils/attention_capture.py",
+      "source_sha256": "85a59f5668969e31a8bf753032eeee28ed52c0fa0cbbe7fb13db64f5d4bf912a",
+      "release_sha256": "85a59f5668969e31a8bf753032eeee28ed52c0fa0cbbe7fb13db64f5d4bf912a",
+      "modified_for_release": false
+    },
+    {
+      "path": "criteria/nce_loss.py",
+      "source": "Facial-Privacy-Protection/criteria/nce_loss.py",
+      "source_sha256": "1e103104b10e8a0e540d65a6bdb01a38a822097962a85067994b499bcdcd938e",
+      "release_sha256": "1e103104b10e8a0e540d65a6bdb01a38a822097962a85067994b499bcdcd938e",
+      "modified_for_release": false
+    },
+    {
+      "path": "criteria/text_templates.py",
+      "source": "Facial-Privacy-Protection/criteria/text_templates.py",
+      "source_sha256": "819f6a03fa61c01d4b677d5a54938d298afc994b437fbc78b45bdb78bf2456b4",
+      "release_sha256": "a24f21e274b0bb0b8e83211538251bd649b35bca47dc09a49b976c0ef57d9fac",
+      "modified_for_release": true
+    },
+    {
+      "path": "criteria/infonce.py",
+      "source": "Facial-Privacy-Protection/criteria/infonce.py",
+      "source_sha256": "c43a8d077951fbfc4714491efc7a098ccc78de9eeb203f7318486beb73cdef85",
+      "release_sha256": "62f070a8137f7af8449e33939aa9aaf728aad61db762dd8d72b3f2fa858eda28",
+      "modified_for_release": true
+    },
+    {
+      "path": "criteria/cosine_loss.py",
+      "source": "Facial-Privacy-Protection/criteria/cosine_loss.py",
+      "source_sha256": "baf4f538959ab266ad330fec123f0b6b5ff9182da05fc6f2f7d9861a56c88624",
+      "release_sha256": "755cbe7b14941e08bbe546d28896b8ed443a302c34439fc8bfbe7c1167fd3003",
+      "modified_for_release": true
+    },
+    {
+      "path": "clip/__init__.py",
+      "source": "Facial-Privacy-Protection/clip/__init__.py",
+      "source_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+      "release_sha256": "d7930eb290ebed432116795c91473200d098451a94c0aedd4ae0f934f97955e8",
+      "modified_for_release": false
+    },
+    {
+      "path": "clip/simple_tokenizer.py",
+      "source": "Facial-Privacy-Protection/clip/simple_tokenizer.py",
+      "source_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+      "release_sha256": "d1b09f10ed3d1e2c343619cb98cbfacb92363dd8607526a43aa7fe2d60d15bad",
+      "modified_for_release": false
+    },
+    {
+      "path": "clip/clip.py",
+      "source": "Facial-Privacy-Protection/clip/clip.py",
+      "source_sha256": "8c91faa87a509077172d03af7072bb1520327c2157021a0ffcd481973d83d245",
+      "release_sha256": "8c91faa87a509077172d03af7072bb1520327c2157021a0ffcd481973d83d245",
+      "modified_for_release": false
+    },
+    {
+      "path": "clip/model.py",
+      "source": "Facial-Privacy-Protection/clip/model.py",
+      "source_sha256": "3883290bf267deee719091f6454bf1edc3b97569c580b4dda7a8864f6b619040",
+      "release_sha256": "3883290bf267deee719091f6454bf1edc3b97569c580b4dda7a8864f6b619040",
+      "modified_for_release": false
+    },
+    {
+      "path": "clip/bpe_simple_vocab_16e6.txt.gz",
+      "source": "Facial-Privacy-Protection/clip/bpe_simple_vocab_16e6.txt.gz",
+      "source_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+      "release_sha256": "924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a",
+      "modified_for_release": false
+    },
+    {
+      "path": "assets/face_recognition_models/__init__.py",
+      "source": "Facial-Privacy-Protection/assets/face_recognition_models/__init__.py",
+      "source_sha256": "a9feb052ceb41aaa5336e0642cd1e9cfc9271652ac2ac7427ae8605d881f2adc",
+      "release_sha256": "a9feb052ceb41aaa5336e0642cd1e9cfc9271652ac2ac7427ae8605d881f2adc",
+      "modified_for_release": false
+    },
+    {
+      "path": "assets/face_recognition_models/facenet.py",
+      "source": "AMT-GAN asset archive: assets/models/facenet.py",
+      "source_sha256": "94402c109a336c25de28beb3879880ce3c6bb6875c900787138d28c6de6ccce9",
+      "release_sha256": "cf97f436739c8dd9689fc7879fcd947a052a2c3a809ad40c1e195a41c6a0dd2f",
+      "modified_for_release": true
+    },
+    {
+      "path": "assets/face_recognition_models/irse.py",
+      "source": "AMT-GAN asset archive: assets/models/irse.py",
+      "source_sha256": "3c7889c35fe946e30a73ae958955974c8669b38eb5ee6a509feaeb58299be3e6",
+      "release_sha256": "d40303e222f6aa35ae5fb5bef47e40e1b123bc42b2ff0dd69edcdf88521aa130",
+      "modified_for_release": true
+    },
+    {
+      "path": "assets/face_recognition_models/ir152.py",
+      "source": "AMT-GAN asset archive: assets/models/ir152.py",
+      "source_sha256": "dbb0b563accbd41000633bd3e1eda94936ceb18555fa35641ae9e08632992551",
+      "release_sha256": "d8ac7c5130fb0bfdbdc597de4b3d6fe07f6018c3e1c3d4ec73108eb2e0b2c8dc",
+      "modified_for_release": true
+    }
+  ]
+}

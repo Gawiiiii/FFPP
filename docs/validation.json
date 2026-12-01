@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-01",
+  "timezone": "Asia/Shanghai",
+  "python": "3.13.5",
+  "packages": {
+    "torch": "2.11.0",
+    "torchvision": "0.26.0",
+    "diffusers": "0.37.1",
+    "transformers": "5.5.4",
+    "huggingface-hub": "1.26.0",
+    "numpy": "2.4.0",
+    "Pillow": "12.0.0",
+    "facenet-pytorch": "2.5.3"
+  },
+  "checks": {
+    "python_syntax": {
+      "passed": true,
+      "files": 34
+    },
+    "unit_tests": {
+      "passed": true,
+      "count": 5,
+      "command": "python -m unittest discover -s tests -v"
+    },
+    "cli_help": {
+      "align.py": 0,
+      "cache_teacher_outputs.py": 0,
+      "train_student_wdp.py": 0,
+      "generate_student_outputs.py": 0,
+      "evaluate_baseline_verification_protocol.py": 0,
+      "evaluate_quality_fast.py": 0,
+      "evaluate_quality_protocol.py": 0,
+      "evaluate_protocol_fid.py": 0,
+      "summarize_protocol_run.py": 0,
+      "scripts/augment_teacher_cache_attention.py": 0,
+      "scripts/check_assets.py": 0
+    },
+    "synthetic_stage1_cli_training_and_optimizer_resume": true,
+    "tiny_frozen_diffusers_rollout_attention_and_gradients": true,
+    "fr_definitions_strict_load_and_512d_forward": {
+      "facenet": true,
+      "ir152": true,
+      "irse50": true,
+      "mobile_face": true
+    },
+    "asset_checker_reports_expected_missing_external_assets": true
+  },
+  "limitations": {
+    "legacy_pinned_environment_recreated": false,
+    "full_teacher_generation_run": false,
+    "full_student_training_run": false,
+    "paper_benchmark_reproduced": false,
+    "note": "Checks used the installed environment, synthetic tensors, and local FR weights (not distributed). External data and model downloads are required for full runs."
+  }
+}

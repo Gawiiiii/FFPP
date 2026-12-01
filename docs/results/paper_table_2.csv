@@ -1,0 +1,8 @@
+method,psr,fid,psnr,ssim,pdf_page,source
+Adv-Makeup,14.72,4.2282,34.5152,0.985,10,"Submitted manuscript, Table 2"
+AMT-GAN,52.84,34.4405,19.5045,0.7873,10,"Submitted manuscript, Table 2"
+CLIP2Protect,64.9,37.1172,19.3537,0.6025,10,"Submitted manuscript, Table 2"
+DiffAM,77.88,26.1015,20.526,0.8861,10,"Submitted manuscript, Table 2"
+DiffProtect,51.05,28.2912,24.207,0.8785,10,"Submitted manuscript, Table 2"
+WDP,80.2,15.3212,27.7223,0.8393,10,"Submitted manuscript, Table 2"
+Ours,78.61,17.9113,28.287,0.8481,10,"Submitted manuscript, Table 2"
